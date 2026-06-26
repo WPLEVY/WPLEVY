@@ -1,4 +1,4 @@
-# William B. Plevy
+# William Plevy
 
 ### Applied AI | Business Systems | Product Builder
 

@@ -1,12 +1,12 @@
 # William Plevy
 
-### Applied AI | Business Systems | Product Builder
+### Applied AI | Product Builder | Business Systems
 
 I build AI-powered products that eliminate friction from high-trust professional workflows.
 
-My background spans business law, real estate, entrepreneurship, and applied artificial intelligence. After spending more than fifteen years helping clients solve complex legal and business problems, I realized that the most valuable opportunities for AI aren't found by asking where AI can be used. They're found by identifying where valuable human time is being wasted.
+My background spans business law, real estate, entrepreneurship, and applied artificial intelligence. After more than fifteen years helping clients solve complex legal and business problems, I realized that the greatest opportunities for AI are not found by asking where AI can be used. They are found by identifying where valuable human time is being wasted.
 
-Today I build products that combine domain expertise, thoughtful workflow design, and modern AI to simplify complex work without replacing professional judgment.
+Today I build products that combine domain expertise, thoughtful workflow design, and modern AI to simplify complex work while preserving professional judgment.
 
 ## Current Projects
 
@@ -20,18 +20,18 @@ Applied AI for referral intelligence and relationship-driven business developmen
 
 ### AskPlevy
 
-Researching how artificial intelligence is transforming professional expertise, trust, and discoverability.
+Exploring how artificial intelligence is transforming professional expertise, trust, and discoverability.
 
 ## Areas of Interest
 
 * Applied Artificial Intelligence
-* Workflow Automation
+* Product Development
 * Business Systems Design
-* Product Strategy
-* Legal Technology
+* Workflow Automation
 * Agentic AI
-* Generative Engine Optimization (GEO)
+* Knowledge Systems
 * AI Search
+* Generative Engine Optimization (GEO)
 * Human-AI Collaboration
 
 ## My Philosophy
@@ -54,9 +54,8 @@ The best AI products don't generate the most text.
 
 They remove the most friction.
 
-Every project I build reflects that philosophy.
+Every product I build reflects that philosophy.
 
 ---
 
 *"Build things that matter. Measure everything. Keep improving."*
-

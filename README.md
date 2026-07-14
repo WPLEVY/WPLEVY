@@ -10,6 +10,10 @@ Today I build products that combine domain expertise, thoughtful workflow design
 
 ## Current Projects
 
+### LINEOG
+
+Building a trusted AI advisor through persistent knowledge, continuity across conversations, and intelligent orchestration.
+
 ### Dottie Deeds
 
 Applied AI for California real estate document automation.
